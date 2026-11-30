@@ -29,7 +29,7 @@ jobs:
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
       - name: Préparer
         id: prep
@@ -62,27 +62,15 @@ jobs:
             *)     echo "ai=true"  >> "$GITHUB_OUTPUT"; echo "games=true"  >> "$GITHUB_OUTPUT" ;;
           esac
 
-      - name: Vérifier la clé API et les crédits
+      - name: Vérifier le jeton d'abonnement Claude
         env:
-          KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
-          if [ -z "$KEY" ]; then
-            echo "::error::Secret ANTHROPIC_API_KEY introuvable. Ajoutez-le dans Settings → Secrets and variables → Actions → onglet Secrets (nom exact : ANTHROPIC_API_KEY)."
+          if [ -z "$TOKEN" ]; then
+            echo "::error::Secret CLAUDE_CODE_OAUTH_TOKEN introuvable. Générez-le avec la commande « claude setup-token » puis ajoutez-le dans Settings → Secrets and variables → Actions → onglet Secrets (nom exact : CLAUDE_CODE_OAUTH_TOKEN)."
             exit 1
           fi
-          # Appel minimal (1 jeton) pour obtenir un message d'erreur clair : clé invalide, crédits épuisés…
-          code=$(curl -sS -o /tmp/check.json -w "%{http_code}" https://api.anthropic.com/v1/messages \
-            -H "x-api-key: $KEY" -H "anthropic-version: 2023-06-01" -H "content-type: application/json" \
-            -d '{"model":"claude-haiku-5-5","max_tokens":1,"messages":[{"role":"user","content":"ok"}]}')
-          msg=$(python3 -c "import json;d=json.load(open('/tmp/check.json'));e=d.get('error') or {};print((e.get('type','')+' : '+e.get('message','')).strip(' :'))" 2>/dev/null)
-          echo "Réponse de l'API : HTTP $code ${msg}"
-          case "$code" in
-            200) echo "Clé valide et crédits disponibles." ;;
-            401) echo "::error title=API Claude : clé refusée (HTTP 401)::$msg"; exit 1 ;;
-            400|402|403) echo "::error title=API Claude : requête refusée (HTTP $code)::$msg"; exit 1 ;;
-            429) echo "::error title=API Claude : limite de débit (HTTP 429)::$msg"; exit 1 ;;
-            *) echo "::warning::Réponse inattendue (HTTP $code), la collecte est tentée quand même. Détail : $msg" ;;
-          esac
+          echo "Jeton d'abonnement présent. Sa validité et les limites de l'abonnement sont vérifiées par la collecte elle-même."
 
       - name: Collecte IA
         id: ai
@@ -90,8 +78,8 @@ jobs:
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
         with:
-          # Clé API Claude, rangée dans Settings → Secrets and variables → Actions → Secrets
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Jeton de l'abonnement Claude (claude setup-token), rangé dans Settings → Secrets and variables → Actions → Secrets
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           allowed_bots: "claude[bot],github-actions[bot]"
           display_report: "true"
@@ -113,7 +101,7 @@ jobs:
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
         with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           allowed_bots: "claude[bot],github-actions[bot]"
           display_report: "true"

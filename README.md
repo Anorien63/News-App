@@ -35,8 +35,9 @@ Tout passe par GitHub Actions :
 L'app recharge `news.json` à l'ouverture, au retour dans l'app (après 30 min) et via le bouton d'actualisation.
 
 **Prérequis** :
-- Un secret `ANTHROPIC_API_KEY` (clé API de la Claude Console) dans Settings → Secrets and variables → Actions
-  → onglet **Secrets**. La clé reste chez GitHub et n'apparaît jamais dans le code public.
+- Un secret `CLAUDE_CODE_OAUTH_TOKEN` (jeton de l'abonnement Claude, généré avec la commande `claude setup-token`)
+  dans Settings → Secrets and variables → Actions → onglet **Secrets**. Le jeton reste chez GitHub et
+  n'apparaît jamais dans le code public. Les collectes consomment alors les limites de l'abonnement, pas des crédits API.
 - Settings → Pages → Source : **GitHub Actions**.
 
 Modifier les consignes de recherche : éditer `prompts/ai.md` ou `prompts/games.md`.
