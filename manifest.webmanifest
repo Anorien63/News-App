@@ -1,7 +1,7 @@
 {
   "name": "veille. — actus IA & jeux vidéo",
   "short_name": "veille.",
-  "description": "Votre fil quotidien d'actualités IA et jeux vidéo.",
+  "description": "Votre fil hebdomadaire d'actualités IA et jeux vidéo.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",

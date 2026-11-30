@@ -1,4 +1,4 @@
-# Collecte du jour — thème « games » (jeux vidéo)
+# Collecte de la semaine — thème « games » (jeux vidéo)
 
 Tu alimentes l'app « veille. » de Nahel. Tu tournes dans GitHub Actions : personne ne lit la session,
 il n'y a pas de message à envoyer, ton seul livrable est le fichier `tmp/new-games.json`.

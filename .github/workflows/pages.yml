@@ -1,5 +1,5 @@
 # Vérifie news.json puis publie l'app sur GitHub Pages.
-# Se lance à chaque push sur main, à la main, ou après la veille quotidienne.
+# Se lance à chaque push sur main, à la main, ou après la veille hebdomadaire.
 name: Déploiement de l'app
 
 on:
@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          # après la veille quotidienne : on publie le commit qu'elle vient de pousser
+          # après la veille hebdomadaire : on publie le commit qu'elle vient de pousser
           ref: ${{ inputs.ref || github.ref }}
 
       - name: Vérifier news.json

@@ -1,11 +1,12 @@
-# Collecte quotidienne des actualités → news.json → déploiement de l'app
-name: Veille quotidienne
+# Collecte hebdomadaire des actualités → news.json → déploiement de l'app
+name: Veille hebdomadaire
 
 on:
   schedule:
-    # Horaires GitHub en UTC : 3:07 UTC = 5:07 à Paris l'été, 4:07 l'hiver.
-    # GitHub peut retarder les tâches planifiées de plusieurs heures : lancer tôt garde les actus le matin.
-    - cron: "7 3 * * *"
+    # Chaque lundi à 8 h, heure de Paris (été comme hiver).
+    # GitHub peut retarder les tâches planifiées, parfois de plusieurs heures.
+    - cron: "0 8 * * 1"
+      timezone: "Europe/Paris"
   workflow_dispatch:
     inputs:
       themes:
@@ -30,6 +31,9 @@ jobs:
       changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v6
+        with:
+          # un run mis en file d'attente doit partir du dernier commit, pas de celui du déclenchement
+          ref: main
 
       - name: Préparer
         id: prep
@@ -39,14 +43,14 @@ jobs:
           echo "today=$(date +%F)" >> "$GITHUB_OUTPUT"
           echo "now=$NOW" >> "$GITHUB_OUTPUT"
           # Fenêtre de collecte, par thème :
-          #  - run planifié : depuis la veille à 0 h (J-1) jusqu'au lancement du run ;
-          #  - run manuel   : depuis le dernier run réussi du thème (collecte.json) jusqu'au lancement.
-          DEFAULT_START=$(date -d "yesterday 00:00" +%Y-%m-%dT%H:%M:%S%:z)
+          # run planifié ou manuel : depuis le dernier run réussi du thème (collecte.json) jusqu'au
+          # lancement, sans remonter à plus de 7 jours (au-delà, la rétention supprimerait les articles).
+          DEFAULT_START=$(date -d "$(date -d '7 days ago' +%F) 00:00" +%Y-%m-%dT%H:%M:%S%:z)
           for T in ai games; do
             START="$DEFAULT_START"
-            if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -f collecte.json ]; then
+            if [ -f collecte.json ]; then
               LAST=$(python3 -c "import json; print(json.load(open('collecte.json')).get('$T', ''))")
-              [ -n "$LAST" ] && START="$LAST"
+              if [[ "$LAST" > "$DEFAULT_START" ]]; then START="$LAST"; fi
             fi
             echo "${T}_start=$START" >> "$GITHUB_OUTPUT"
             echo "${T}_since=${START:0:10}" >> "$GITHUB_OUTPUT"
@@ -124,7 +128,7 @@ jobs:
           --until "${{ steps.prep.outputs.today }}"
 
       # Heure de ce run, par thème, uniquement si la collecte du thème a réussi :
-      # le prochain run manuel repartira de là.
+      # le prochain run repartira de là.
       - name: Enregistrer l'heure de collecte
         env:
           NOW: ${{ steps.prep.outputs.now }}

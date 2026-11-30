@@ -1,5 +1,5 @@
 /* veille. — fil d'actualités IA & jeux vidéo
- * Lit news.json (mis à jour chaque matin par une tâche planifiée Claude).
+ * Lit news.json (mis à jour chaque lundi par GitHub Actions).
  * Les articles enregistrés, aimés et lus restent sur l'appareil (localStorage). */
 (function () {
   'use strict';
@@ -355,11 +355,11 @@
         ? '<div class="empty">' + ICON.bookmark.replace('stroke="currentColor"', 'stroke="#FFB27A"') +
           '<h2>Rien d’enregistré pour l’instant</h2><p>Touchez l’icône signet sous une actualité pour la retrouver ici, même hors ligne.</p>' +
           '<button type="button" class="btn-primary" data-action="tab" data-id="home">Parcourir l’actu</button></div>'
-        : '<div class="empty"><h2>Pas encore d’actualité ici</h2><p>La prochaine collecte a lieu demain matin. Vous pouvez aussi actualiser maintenant.</p>' +
+        : '<div class="empty"><h2>Pas encore d’actualité ici</h2><p>La prochaine collecte a lieu lundi matin. Vous pouvez aussi actualiser maintenant.</p>' +
           '<button type="button" class="btn-primary" data-action="refresh">Actualiser</button></div>';
     } else {
       els.list.innerHTML = list.map(function (it, i) { return postHTML(it, i, n); }).join('') +
-        (state.tab === 'saved' ? '' : '<p class="feed-end">Vous êtes à jour · prochaine collecte demain matin</p>');
+        (state.tab === 'saved' ? '' : '<p class="feed-end">Vous êtes à jour · prochaine collecte lundi matin</p>');
     }
     observeSeen();
     renderDetail();

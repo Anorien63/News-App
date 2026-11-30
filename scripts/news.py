@@ -14,7 +14,7 @@
         la fenêtre de collecte sont acceptés (contrôle au jour près ; l'heure est vérifiée par Claude) ;
       - les articles invalides sont écartés (et signalés dans le journal) ;
       - nouveaux articles en tête, doublons retirés (même id, ou même url et même mot-clé : le plus récent gagne) ;
-      - articles de plus de 7 jours supprimés, aucune autre limite ;
+      - articles de plus de 8 jours supprimés, aucune autre limite ;
       - chaque article sans image reçoit l'image d'aperçu officielle de sa page source
         (balises og:image / twitter:image), ou "" si la page n'en propose pas ;
       - updatedAt n'est changé que si le contenu a réellement changé.
@@ -39,7 +39,7 @@ CATEGORIES = {
     "ai": ["modeles", "design", "code", "agents", "business"],
     "games": ["pc", "playstation", "xbox", "nintendo", "mobile", "industrie", "evenements"],
 }
-MAX_AGE_DAYS = 7
+MAX_AGE_DAYS = 8  # une semaine entière entre deux lundis, jour du run compris
 PARIS = ZoneInfo("Europe/Paris")
 ID_RE = re.compile(r"^\d{4}-\d{2}(-\d{2})?-[a-z0-9]+(-[a-z0-9]+)*$")
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -298,7 +298,7 @@ def cmd_merge(args):
         stories.add(key)
         merged.append(it)
 
-    # articles de plus de 7 jours supprimés
+    # articles trop anciens supprimés
     # on garde exactement MAX_AGE_DAYS jours : aujourd'hui et les MAX_AGE_DAYS - 1 jours précédents
     limit = today - timedelta(days=MAX_AGE_DAYS - 1)
     kept_items = [it for it in merged if (item_day(it) is None or item_day(it) >= limit)]

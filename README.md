@@ -1,6 +1,6 @@
 # News-App — veille.
 
-Application personnelle pour iPhone qui rassemble chaque jour les actualités **IA** et **jeux vidéo**.
+Application personnelle pour iPhone qui rassemble chaque semaine les actualités **IA** et **jeux vidéo**.
 C'est une web app (PWA) : elle s'installe sur l'écran d'accueil depuis Safari, sans App Store ni Mac.
 
 ## Installer sur l'iPhone
@@ -13,11 +13,10 @@ C'est une web app (PWA) : elle s'installe sur l'écran d'accueil depuis Safari, 
 
 Tout passe par GitHub Actions :
 
-1. **`Veille quotidienne`** (`.github/workflows/veille.yml`) tourne chaque matin vers 5 h 07 (heure d'été)
-   / 4 h 07 (heure d'hiver), GitHub pouvant retarder le lancement, ou à la main depuis l'onglet **Actions → Veille quotidienne → Run workflow**.
-   - Fenêtre de collecte (heure de Paris) :
-     - run planifié : depuis la veille à 0 h (J-1) jusqu'au lancement du run ;
-     - run manuel : depuis le dernier run réussi du thème jusqu'au lancement.
+1. **`Veille hebdomadaire`** (`.github/workflows/veille.yml`) tourne chaque lundi à 8 h (heure de Paris),
+   GitHub pouvant retarder le lancement, ou à la main depuis l'onglet **Actions → Veille hebdomadaire → Run workflow**.
+   - Fenêtre de collecte (heure de Paris), run planifié ou manuel : depuis le dernier run réussi du thème
+     jusqu'au lancement, sans remonter à plus de 7 jours.
      L'heure de chaque run réussi est notée dans `collecte.json` ; le script refuse les articles
      publiés hors de la fenêtre.
    - Pour limiter les coûts, Claude (modèle Sonnet) lit une liste compacte des articles déjà publiés
@@ -25,7 +24,7 @@ Tout passe par GitHub Actions :
    - Claude (via `anthropics/claude-code-action`) suit `prompts/ai.md` puis `prompts/games.md`
      et écrit les nouveaux articles dans `tmp/new-ai.json` et `tmp/new-games.json`.
    - `scripts/news.py merge` les fusionne dans `news.json` : chaque fichier ne peut ajouter que son thème,
-     les articles mal formés sont écartés, les doublons retirés, les articles de plus de 7 jours supprimés,
+     les articles mal formés sont écartés, les doublons retirés, les articles de plus de 8 jours supprimés,
      puis il visite la page source de chaque nouvel article pour y récupérer son image d'aperçu officielle.
    - Le workflow commite `news.json` puis déclenche le déploiement.
 2. **`Déploiement de l'app`** (`.github/workflows/pages.yml`) vérifie `news.json` (`scripts/news.py check`)
@@ -94,9 +93,9 @@ des `tags` dans le prompt du thème.
 ## Fichiers
 
 - `index.html`, `styles.css`, `app.js` — l'application
-- `news.json` — les actualités du jour (réécrit par la tâche planifiée)
+- `news.json` — les actualités de la semaine (réécrit par le workflow)
 - `manifest.webmanifest`, `icons/` — installation sur l'écran d'accueil
 - `sw.js` — ouverture hors ligne (les actus sont toujours redemandées au réseau d'abord)
 - `prompts/` — consignes de recherche suivies par Claude pour chaque thème
 - `scripts/news.py` — fusion et validation de `news.json`
-- `.github/workflows/` — collecte quotidienne et déploiement
+- `.github/workflows/` — collecte hebdomadaire et déploiement

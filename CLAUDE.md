@@ -16,14 +16,14 @@ Web app personnelle (PWA) pour iPhone 13, mode sombre, fil façon Instagram, act
 - `.github/workflows/veille.yml` (collecte) et `pages.yml` (déploiement). `README.md` : référence du format.
 
 ## Fonctionnement des actus
-1. `veille.yml` : cron `7 3 * * *` (UTC) ou lancement manuel (thèmes : tous / ai / games). Timeout 150 min.
-2. Fenêtre de collecte par thème (heure de Paris) : run planifié = de la veille 0 h jusqu'au lancement ; run manuel = du dernier run réussi du thème (`collecte.json`) jusqu'au lancement.
+1. `veille.yml` : chaque lundi à 8 h (`0 8 * * 1`, `timezone: Europe/Paris`) ou lancement manuel (thèmes : tous / ai / games). Timeout 150 min.
+2. Fenêtre de collecte par thème (heure de Paris) : run planifié ou manuel = du dernier run réussi du thème (`collecte.json`) jusqu'au lancement, 7 jours en arrière au maximum.
 3. `claude-code-action@v1`, modèle `claude-sonnet-5-5`, authentifié par le secret **`CLAUDE_CODE_OAUTH_TOKEN`** (jeton d'abonnement, `claude setup-token`). Outils autorisés : WebSearch, WebFetch, Read, Write, Glob, Grep ; retirés : Bash, Edit, MultiEdit, NotebookEdit, Task. Claude écrit uniquement `tmp/new-ai.json` et `tmp/new-games.json`.
-4. `news.py merge` fusionne : un thème par fichier, articles hors fenêtre refusés, doublons retirés (même id, ou même url ET même mot-clé `hl`), rétention de 7 jours (jour courant + 6 précédents), récupération de l'image `og:image` de la page source (150 pages max par fusion ; page illisible = nouvel essai au run suivant ; `""` = pas d'image).
+4. `news.py merge` fusionne : un thème par fichier, articles hors fenêtre refusés, doublons retirés (même id, ou même url ET même mot-clé `hl`), rétention de 8 jours (jour courant + 7 précédents), récupération de l'image `og:image` de la page source (150 pages max par fusion ; page illisible = nouvel essai au run suivant ; `""` = pas d'image).
 5. Commit de `news.json` + `collecte.json`, puis `pages.yml` vérifie (`news.py check`) et déploie. Un `news.json` cassé bloque la publication, la version en ligne reste intacte.
 6. Si un thème échoue, l'autre est publié et le run passe en rouge.
 
-Les deux tâches planifiées Claude d'origine (`trig_011FGNTnbDDZYfbVSdYPNw9P`, `trig_01VbEjWi6NNPRQz3jyaPAZAy`) sont DÉSACTIVÉES : ne jamais les réactiver ni en recréer. Une collecte manuelle se fait via Actions → Veille quotidienne → Run workflow.
+Les deux tâches planifiées Claude d'origine (`trig_011FGNTnbDDZYfbVSdYPNw9P`, `trig_01VbEjWi6NNPRQz3jyaPAZAy`) sont DÉSACTIVÉES : ne jamais les réactiver ni en recréer. Une collecte manuelle se fait via Actions → Veille hebdomadaire → Run workflow.
 
 ## Format de `news.json` (référence : README.md)
 `{ "version": 1, "updatedAt": "<ISO Paris>", "items": [...] }`. Article : `id` (AAAA-MM-JJ-slug), `theme` (ai|games), `source`, `date` (dans la fenêtre), `dateLabel?`, `headline {pre, hl, post}` (4 à 9 mots), `summary`, `detail?`, `tags[]`, `points[]?`, `url` (page de l'article), `image?` et `imageAlt?` (écrits UNIQUEMENT par `news.py`, jamais à la main ni par Claude).
@@ -36,7 +36,7 @@ Catégories (`tags`, mêmes listes dans `app.js` CATEGORIES et `news.py` CATEGOR
 - Accessibilité : VoiceOver, Dynamic Type, cibles 44 px, contrastes, alt des images. Repli sans image toujours fonctionnel. Fonctionnement hors ligne.
 - Défilement naturel de la page (pas de scroll-snap), toucher le logo = retour en haut. Carte entière cliquable (hors boutons et liens). Catégories favorites en haut, multi-sélection, mémorisées par thème.
 - Vue détail : barre « Retour » `position: fixed`, opaque, couvre la zone de la barre d'état.
-- Service worker : réseau d'abord pour tout (`cache: 'no-cache'`), cache seulement hors ligne. **Incrémenter `CACHE` dans `sw.js` (actuellement `veille-v7`) à chaque modification d'un fichier de l'app**, puis rappeler à Nahel de fermer et rouvrir l'app deux fois sur l'iPhone.
+- Service worker : réseau d'abord pour tout (`cache: 'no-cache'`), cache seulement hors ligne. **Incrémenter `CACHE` dans `sw.js` (actuellement `veille-v8`) à chaque modification d'un fichier de l'app**, puis rappeler à Nahel de fermer et rouvrir l'app deux fois sur l'iPhone.
 - Test local : Chromium de bureau n'a pas de safe-area ; simuler `--safe-top: 47px`.
 
 ## À ne jamais faire
@@ -47,7 +47,7 @@ Catégories (`tags`, mêmes listes dans `app.js` CATEGORIES et `news.py` CATEGOR
 - Demander à Claude, dans les prompts de collecte, d'utiliser Bash/Edit/git, ni plafonner le nombre d'articles.
 
 ## Diagnostic « l'app n'est pas à jour »
-1. Dernier run « Veille quotidienne » : étape en échec (jeton `CLAUDE_CODE_OAUTH_TOKEN`, limites de l'abonnement, collecte IA/jeux, fusion, commit).
+1. Dernier run « Veille hebdomadaire » : étape en échec (jeton `CLAUDE_CODE_OAUTH_TOKEN`, limites de l'abonnement, collecte IA/jeux, fusion, commit).
 2. Run « Déploiement de l'app ».
 3. `python3 scripts/news.py check` sur `main`.
 Un article manquant peut avoir été refusé « hors de la fenêtre de collecte » (journal de l'étape Fusionner ; vérifier `collecte.json`). Une image manquante n'est pas une panne.
