@@ -1,7 +1,80 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T10:00:03+01:00",
+  "updatedAt": "2026-11-30T14:26:08+01:00",
   "items": [
+    {
+      "id": "2026-11-30-gta-6-mise-a-jour-correctifs",
+      "theme": "games",
+      "source": "Pure Xbox",
+      "date": "2026-11-30",
+      "headline": {
+        "pre": "",
+        "hl": "GTA 6",
+        "post": " reçoit sa plus grosse mise à jour"
+      },
+      "summary": "Rockstar déploie le 30 novembre la plus importante mise à jour de GTA 6 à ce jour, centrée sur les correctifs. Elle corrige notamment deux bugs marquants sur Xbox, dont un contournement du plafond de 30 images par seconde.",
+      "detail": "La mise à jour (title update 930.087.001, détaillée sur la page de support de Rockstar) est présentée par Pure Xbox comme la plus importante du jeu jusqu'ici, mais elle n'ajoute aucune nouveauté : elle se concentre sur des corrections. Sur Xbox, elle règle un bug lié à la reprise rapide (Quick Resume) qui permettait de débloquer la fréquence d'images au-delà de 30 FPS ; selon le site, ce ne devrait plus être possible. Elle supprime aussi un mode première personne accidentel déclenché par un bug du téléphone en jeu. Les notes couvrent par ailleurs des progressions bloquées, des missions manquantes ou en double, des plantages, des écrans noirs, des problèmes audio, la météo, la police, les magasins, la physique des véhicules et l'interface. Elles sont classées en dix catégories, sans total de correctifs communiqué. Dans les commentaires, des joueurs plaisantent sur l'ampleur de la liste et sur la fin du mode première personne, et certains estiment que le jeu reste globalement stable.",
+      "tags": [
+        "xbox",
+        "playstation"
+      ],
+      "points": [
+        "Mise à jour déployée le 30 novembre sur Xbox Series X|S et PS5",
+        "Correctifs uniquement, aucune nouvelle fonctionnalité",
+        "Bug Quick Resume qui débloquait plus de 30 FPS sur Xbox corrigé",
+        "Mode première personne accidentel via le téléphone supprimé"
+      ],
+      "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
+      "image": "https://images.purexbox.com/b80815940eadc/1280x720.jpg"
+    },
+    {
+      "id": "2026-11-30-xbox-retraits-fermetures-decembre",
+      "theme": "games",
+      "source": "Pure Xbox",
+      "date": "2026-11-29",
+      "headline": {
+        "pre": "Huit retraits et fermetures de serveurs sur ",
+        "hl": "Xbox",
+        "post": " en décembre"
+      },
+      "summary": "Pure Xbox recense huit retraits du Store ou fermetures de serveurs prévus en décembre 2026. Parmi eux, les serveurs de NBA 2K25 fermeront définitivement le 31 décembre.",
+      "detail": "Il s'agit du dernier récapitulatif de l'année de Pure Xbox, qui regroupe ces annonces plutôt que d'écrire un article par titre. Conan Exiles fusionnera ses serveurs officiels peu peuplés le 3 décembre à partir de 15h UTC, sur Xbox et PlayStation, en préparation de l'édition « Enhanced » sur Xbox Series X|S. SYNDUALITY Echo of Ada perdra sa monétisation le 18 décembre avant une fermeture complète des serveurs en 2027, et NBA 2K25 s'arrêtera le 31 décembre. Cinq jeux seront retirés du Store d'ici fin décembre : Avatar: The Last Airbender - Quest for Balance, Hotel Transylvania 3: Monsters Overboard, Street Outlaws: The List, Street Outlaws 2: Winner Takes All et Trollhunters: Defenders of Arcadia. Les quatre premiers, de l'éditeur GameMill Entertainment, étaient déjà annoncés. HEROish et Where The Snow Settles ont par ailleurs été retirés définitivement récemment, sans téléchargement possible même pour les propriétaires. D'autres retraits imprévus restent possibles, et New World: Aeternum fermera ses serveurs fin janvier 2027.",
+      "tags": [
+        "xbox"
+      ],
+      "points": [
+        "Conan Exiles : fusion de serveurs le 3 décembre",
+        "NBA 2K25 : serveurs fermés le 31 décembre",
+        "SYNDUALITY Echo of Ada : monétisation coupée le 18 décembre",
+        "Cinq jeux retirés du Store Xbox d'ici fin décembre"
+      ],
+      "url": "https://www.purexbox.com/news/2026/11/eight-xbox-delistings-and-server-closures-are-planned-for-december-2026",
+      "image": "https://images.purexbox.com/c6402e1f70538/1280x720.jpg"
+    },
+    {
+      "id": "2026-11-30-game-awards-2026-horaires",
+      "theme": "games",
+      "source": "Pure Xbox",
+      "date": "2026-11-29",
+      "headline": {
+        "pre": "",
+        "hl": "The Game Awards",
+        "post": " 2026 : date et horaires"
+      },
+      "summary": "The Game Awards 2026 auront lieu le jeudi 10 décembre. En France, le début de la cérémonie tombe à 1h30 du matin dans la nuit du 10 au 11 décembre.",
+      "detail": "Pure Xbox publie son guide de la cérémonie : démarrage à 19h30 à New York (EST), soit 1h30 du matin en Europe (CET) le 11 décembre. Le show dure habituellement environ trois heures, voire plus. Il sera diffusé sur la chaîne YouTube des Game Awards et, nouveauté, sur Amazon Prime et Disney+. Aucun jeu n'était confirmé au moment de la rédaction ; Geoff Keighley parle d'un « show très spécial ». Le site évoque des pistes sans confirmation : de nouvelles images de Spyro: A Realm Reborn (avec une possible date de sortie), de Fable et de Clockwork Revolution. Une révélation de la console Xbox Project Helix est jugée peu probable, mais pas impossible. GTA 6 est nommé pour le jeu de l'année et largement attendu comme vainqueur.",
+      "tags": [
+        "evenements"
+      ],
+      "points": [
+        "Cérémonie le 10 décembre, 19h30 EST (1h30 CET le 11)",
+        "Diffusion sur YouTube, Amazon Prime et Disney+",
+        "GTA 6 nommé pour le jeu de l'année",
+        "Aucune annonce confirmée ; Spyro, Fable et Clockwork Revolution évoqués"
+      ],
+      "url": "https://www.purexbox.com/guides/the-game-awards-2026-date-start-times-and-everything-you-need-to-know",
+      "image": "https://images.purexbox.com/8de45eafdd491/1280x720.jpg"
+    },
     {
       "id": "2026-11-30-amazon-rachete-decart",
       "theme": "ai",
