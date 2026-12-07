@@ -1,7 +1,214 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T14:26:08+01:00",
+  "updatedAt": "2026-12-07T21:28:34+01:00",
   "items": [
+    {
+      "id": "2026-12-03-cognition-78-milliards",
+      "theme": "ai",
+      "source": "Cognition",
+      "date": "2026-12-03",
+      "headline": {
+        "pre": "",
+        "hl": "Cognition",
+        "post": " lève 3 milliards à 78 milliards"
+      },
+      "summary": "Cognition, éditeur de l'agent de code Devin, annonce une levée de plus de 3 milliards de dollars pour une valorisation de 78 milliards. Son revenu annualisé est passé de près de 900 millions en septembre à plus de 1,4 milliard.",
+      "detail": "Cognition publie le 3 décembre sa nouvelle levée de fonds, menée par Founders Fund, General Catalyst, Lightspeed, Khosla Ventures et Avenir. Le montant dépasse 3 milliards de dollars pour une valorisation de 78 milliards. Le revenu annualisé a grimpé de près de 900 millions de dollars en septembre à plus de 1,4 milliard. L'entreprise dit vouloir investir dans des agents qui travaillent comme des membres d'équipe, comme Devin Bots qui entretiennent une partie d'un code, et dans la sécurité logicielle. Elle annonce aussi Devin Security 2.0 et jusqu'à 40 % d'efficacité de coût en plus pour toutes les sessions Devin. La répartition précise des fonds n'est pas donnée. Pour les développeurs, c'est le signe que les agents de code autonomes attirent des capitaux massifs.",
+      "tags": [
+        "code",
+        "agents",
+        "business"
+      ],
+      "points": [
+        "Plus de 3 milliards de dollars levés, valorisation de 78 milliards",
+        "Revenu annualisé : de ~900 M$ à plus de 1,4 Md$ depuis septembre",
+        "Lancement de Devin Bots et Devin Security 2.0",
+        "Sessions Devin jusqu'à 40 % moins chères à efficacité égale"
+      ],
+      "url": "https://cognition.com/blog/cognition-at-78b",
+      "image": "https://cognition.com/images/cognition-at-78b/cover.png",
+      "imageAlt": "Cognition at $78B: Building and Securing the World’s Software"
+    },
+    {
+      "id": "2026-12-02-openai-dots-chatgpt-plus",
+      "theme": "ai",
+      "source": "OpenAI",
+      "date": "2026-12-02",
+      "headline": {
+        "pre": "",
+        "hl": "Dots",
+        "post": " d'OpenAI arrive dans ChatGPT Plus"
+      },
+      "summary": "OpenAI étend Dots, son assistant personnel proactif, aux abonnés ChatGPT Plus du monde entier, y compris l'EEE, le Royaume-Uni et la Suisse. L'offre inclut aussi Pro et Business, avec un usage temporairement étendu.",
+      "detail": "Dots est un assistant qui prend en charge des tâches continues, apprend les préférences de l'utilisateur et agit avant d'être sollicité. Le 2 décembre, OpenAI l'ouvre à Plus partout, ainsi qu'à Pro, Business Standard et Business Premium. ChatGPT Enterprise l'active par défaut, gratuitement jusqu'au 13 janvier 2027, la facturation commençant le 14 janvier. L'annonce ajoute la connexion à des sites, le paiement par portefeuille (réservé aux abonnés Plus et Pro aux États-Unis, avec accord pour chaque achat), une vue d'activité, un Privacy Center et une mise à jour mobile. Les tâches exécutées dans Codex ou ChatGPT Work comptent dans le quota du forfait. Une adresse e-mail dédiée et l'aide en réunion sont annoncées comme à venir, sans date.",
+      "tags": [
+        "agents",
+        "business"
+      ],
+      "points": [
+        "Disponible avec Plus dans le monde, EEE, Royaume-Uni et Suisse inclus",
+        "Paiement par portefeuille limité aux abonnés Plus et Pro américains",
+        "Enterprise gratuit jusqu'au 13 janvier 2027",
+        "Adresse e-mail dédiée et aide en réunion à venir"
+      ],
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+      "imageAlt": "Bringing dots to more people in ChatGPT, with five colorful fuzzy dot characters on a pastel background."
+    },
+    {
+      "id": "2026-12-02-claude-sur-site-aws-ai-factories",
+      "theme": "ai",
+      "source": "Amazon (AWS)",
+      "date": "2026-12-02",
+      "headline": {
+        "pre": "",
+        "hl": "Claude",
+        "post": " s'exécute dans vos data centers via AWS"
+      },
+      "summary": "AWS et Anthropic annoncent que les modèles Claude peuvent tourner dans les data centers des clients grâce aux AWS AI Factories et Amazon Bedrock. Claude Managed Agents for Amazon Bedrock est aussi lancé en préversion.",
+      "detail": "Annoncée dans le cadre de re:Invent, l'offre permet pour la première fois d'exécuter l'inférence de Claude (Opus, Sonnet, Haiku et Fable) sur site, chez des clients à fortes exigences de souveraineté. AWS affirme que les fournisseurs de modèles n'accèdent pas aux contenus des clients et que ceux-ci ne servent pas à l'entraînement, en citant AWS Nitro v7 et un fonctionnement « Zero Operator Access ». Claude Managed Agents for Amazon Bedrock, service d'agents géré fournissant le harnais d'Anthropic, est disponible en préversion. Akbank, Forlex et Petrobras sont cités, mais comme clients qui évaluent l'offre, pas comme déploiements confirmés. Tarifs, régions et date de disponibilité générale ne sont pas précisés.",
+      "tags": [
+        "agents",
+        "business"
+      ],
+      "points": [
+        "Claude exécuté pour la première fois dans les data centers clients",
+        "Claude Managed Agents for Bedrock disponible en préversion",
+        "Akbank, Forlex et Petrobras évaluent l'offre",
+        "Prix, régions et date de disponibilité générale non communiqués"
+      ],
+      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "image": "https://assets.aboutamazon.com/dims4/default/6737e75/2147483647/strip/true/crop/1920x960+0+60/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F1b%2F05%2Fa06f017345269832c810cacb9d86%2Faws-anthropic-amazon-news.jpg",
+      "imageAlt": "AWS logo with Anthropic logo"
+    },
+    {
+      "id": "2026-12-02-discovery-loop-jeff-dean-1-2-milliard",
+      "theme": "ai",
+      "source": "TechCrunch",
+      "date": "2026-12-02",
+      "headline": {
+        "pre": "Jeff Dean : ",
+        "hl": "Discovery Loop",
+        "post": " lève 1,2 milliard"
+      },
+      "summary": "La startup de Jeff Dean, Discovery Loop, annonce un tour d'amorçage de 1,2 milliard de dollars mené par Radical Ventures et Khosla Ventures. Elle veut utiliser l'IA pour mener des expériences de recherche scientifique.",
+      "detail": "Jeff Dean a quitté Google en août 2026 et fondé Discovery Loop avec Sanjay Ghemawat, Quoc Le et Oriol Vinyals. Le tour, annoncé le 2 décembre, réunit aussi Lightspeed, Kleiner Perkins, Doerr Capital, Alphabet et plus de 200 business angels dont Geoffrey Hinton et Yann LeCun. L'entreprise, une société d'intérêt public, compte 43 personnes recrutées après environ 400 entretiens. Elle a d'abord construit sa propre infrastructure (gestion de versions, système de fichiers distribué, ordonnanceur, harnais de code), ce qui la rendrait selon Dean au moins 10 fois plus productive par personne. La valorisation n'est pas publiée, ni les produits, ni le modèle économique.",
+      "tags": [
+        "business",
+        "modeles"
+      ],
+      "points": [
+        "1,2 milliard de dollars, mené par Radical Ventures et Khosla Ventures",
+        "Fondateurs : Jeff Dean, Sanjay Ghemawat, Quoc Le, Oriol Vinyals",
+        "43 employés, valorisation non communiquée",
+        "Objectif : automatiser la recherche scientifique avec l'IA"
+      ],
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014"
+    },
+    {
+      "id": "2026-12-01-amazon-ergo-modele-open-weights",
+      "theme": "ai",
+      "source": "Amazon",
+      "date": "2026-12-01",
+      "headline": {
+        "pre": "Amazon publie ",
+        "hl": "Ergo",
+        "post": ", modèle open weights"
+      },
+      "summary": "Amazon Frontier Model Research dévoile Ergo, un modèle de raisonnement agentique publié en open weights. Amazon annonce 74,2 % sur DeepSWE, soit la première place parmi les modèles open weights américains.",
+      "detail": "Publié le 1er décembre, Ergo est présenté comme un modèle de raisonnement agentique conçu pour le travail réel, diffusé en « fully open weights » : on peut l'exécuter sur son propre matériel ou l'adapter à ses données. Amazon indique 74,2 % sur DeepSWE, derrière Kimi K3.1 Pro (77,9 %), 46,2 % sur Terminal-Bench 4.0 et 31,5 % sur FrontierSWE v2, des rangs de premier parmi les modèles américains ou open weights. Sur son banc interne AI SWE, Ergo met en moyenne 14,3 minutes et 1,41 $ par tâche, contre 21,7 minutes et 1,58 $ pour Kimi K3.1 Pro. Tous ces chiffres sont publiés par Amazon. La page lue ne précise ni l'architecture, ni le nombre de paramètres, ni la licence.",
+      "tags": [
+        "modeles",
+        "code",
+        "agents"
+      ],
+      "points": [
+        "Modèle agentique en open weights publié par Amazon",
+        "DeepSWE : 74,2 %, contre 77,9 % pour Kimi K3.1 Pro",
+        "Terminal-Bench 4.0 : 46,2 %, premier des modèles américains",
+        "Chiffres publiés par Amazon, non vérifiés indépendamment"
+      ],
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "image": "https://assets.aboutamazon.com/dims4/default/bca21b9/2147483647/strip/true/crop/1919x960+0+82/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F6b%2F67%2F1ebd35c1479095515c9910b81bb5%2Famazon-ergo-amazon-news.jpg",
+      "imageAlt": "Introducing Amazon Ergo"
+    },
+    {
+      "id": "2026-12-03-xbox-methodical-games-halo",
+      "theme": "games",
+      "source": "Pure Xbox",
+      "date": "2026-12-03",
+      "headline": {
+        "pre": "Xbox rachète ",
+        "hl": "Methodical Games",
+        "post": " pour le prochain Halo"
+      },
+      "summary": "Xbox et Activision annoncent l'acquisition de Methodical Games, studio fondé en 2022, pour développer le prochain jeu Halo. Il deviendra un studio Activision dédié à la franchise.",
+      "detail": "Methodical Games a été fondé en 2022 et n'a encore sorti ni annoncé aucun jeu. Il est dirigé par Frank Gigliotti, ancien Lead Software Engineer sur plusieurs Call of Duty de l'ère Xbox 360 puis sur le premier Titanfall, qui a aussi participé au lancement du mode Battle Royale de Fortnite. L'équipe compte des vétérans de Call of Duty, Titanfall, Gears of War, Fortnite, Destiny, Apex Legends et Halo. Rob Kostich, président d'Activision, parle d'une équipe dédiée à l'avenir de la franchise. Aucun détail sur le jeu n'est donné : selon Variety, cité par Pure Xbox, le projet en est à ses tout débuts. Halo Studios continuera de soutenir les jeux Halo actuels. Cette annonce suit celle de septembre 2026, qui confirmait qu'Activision développerait le prochain Halo, et les suppressions de postes chez Halo Studios en août. Chez les lecteurs, les avis sont partagés : certains doutent de la logique d'un rachat alors que d'autres studios ont été fermés, d'autres saluent l'arrivée de vétérans du secteur.",
+      "tags": [
+        "xbox",
+        "pc",
+        "industrie"
+      ],
+      "points": [
+        "Studio fondé en 2022, dirigé par Frank Gigliotti",
+        "Il devient un studio Activision dédié à Halo",
+        "Aucun jeu annoncé, projet à ses tout débuts",
+        "Halo Studios continue de soutenir les jeux actuels"
+      ],
+      "url": "https://www.purexbox.com/news/2026/12/xbox-officially-acquires-new-studio-to-develop-the-next-halo-game",
+      "image": "https://images.purexbox.com/86381f23f6a3c/1280x720.jpg"
+    },
+    {
+      "id": "2026-12-03-marvels-iron-man-xbox-2027",
+      "theme": "games",
+      "source": "Pure Xbox",
+      "date": "2026-12-03",
+      "headline": {
+        "pre": "",
+        "hl": "Marvel's Iron Man",
+        "post": " dévoile son premier trailer"
+      },
+      "summary": "EA Motive présente le premier trailer de Marvel's Iron Man, jeu solo attendu en 2027 sur Xbox Series X|S. La date de sortie précise n'est pas encore communiquée.",
+      "detail": "Le jeu est développé par EA Motive, déjà à l'origine de Marvel's Guardians of the Galaxy, et Olivier Proulx en est le producteur exécutif. Son développement avait été révélé en septembre 2022, alors à un stade précoce. Il est présenté comme une aventure solo, sans multijoueur, avec un combat à quatre quadrants, du vol propulsé par les répulseurs et de nombreuses options de personnalisation. Selon EA, l'histoire est originale et se situe au début de la carrière de Tony Stark, en s'inspirant de plus de 60 ans de comics. Seule la version Xbox Series X|S est confirmée dans l'article de Pure Xbox, qui ne mentionne pas d'autres plateformes. Pure Xbox estime que la date de sortie devrait être annoncée d'ici environ six mois. Un « Marvel's Iron Man Direct » est prévu le mercredi 20 janvier sur YouTube et Disney+ pour présenter le gameplay plus en détail.",
+      "tags": [
+        "xbox"
+      ],
+      "points": [
+        "Développé par EA Motive, jeu solo",
+        "Sortie prévue en 2027 sur Xbox Series X|S",
+        "Histoire originale au début de la carrière de Tony Stark",
+        "Iron Man Direct le 20 janvier sur YouTube et Disney+"
+      ],
+      "url": "https://www.purexbox.com/news/2026/12/marvels-iron-man-releases-on-xbox-in-2027-and-heres-the-first-trailer",
+      "image": "https://images.purexbox.com/06b1a6eb77fe2/1280x720.jpg"
+    },
+    {
+      "id": "2026-12-02-state-of-decay-3-acces-anticipe",
+      "theme": "games",
+      "source": "Pure Xbox",
+      "date": "2026-12-02",
+      "headline": {
+        "pre": "",
+        "hl": "State of Decay 3",
+        "post": " : accès anticipé le 2 mars"
+      },
+      "summary": "State of Decay 3 entrera en accès anticipé sur PC le 2 mars 2027, avec Secret Mode comme nouvel éditeur. Le jeu n'est plus un titre first-party Xbox depuis la séparation entre Microsoft et Undead Labs.",
+      "detail": "Annoncé en 2020, State of Decay 3 sera disponible en accès anticipé sur PC uniquement, via le Microsoft Store et Steam, et accessible depuis l'application Xbox PC. Secret Mode, qui vient de publier Star Wars: Galactic Racer, devient l'éditeur du jeu. Le titre n'est plus first-party Xbox depuis la séparation entre Microsoft et Undead Labs. Le studio confirme une arrivée sur Xbox Game Pass, sans date, et veut présenter ces plans plus tard avec ses partenaires chez Xbox. Sa priorité est le PC, en raison de sa taille réduite depuis son indépendance, et les versions console sont prévues entre l'accès anticipé et le lancement complet. Pure Xbox avance, à titre d'estimation propre et non d'annonce officielle, une version Xbox Series X|S 6 à 12 mois après le PC. On ignore aussi si le jeu arrivera sur Game Pass PC dès l'accès anticipé.",
+      "tags": [
+        "pc",
+        "xbox",
+        "industrie"
+      ],
+      "points": [
+        "Accès anticipé PC le 2 mars 2027",
+        "Disponible sur Microsoft Store et Steam",
+        "Secret Mode devient l'éditeur",
+        "Game Pass confirmé, sans date"
+      ],
+      "url": "https://www.purexbox.com/news/2026/12/state-of-decay-3-gets-early-access-release-date-and-new-publisher-following-xbox-split",
+      "image": "https://images.purexbox.com/7a84d3ddc0df5/1280x720.jpg"
+    },
     {
       "id": "2026-11-30-gta-6-mise-a-jour-correctifs",
       "theme": "games",
@@ -26,126 +233,6 @@
       ],
       "url": "https://www.purexbox.com/news/2026/11/gta-6-gets-its-biggest-update-so-far-includes-fix-for-two-big-xbox-glitches",
       "image": "https://images.purexbox.com/b80815940eadc/1280x720.jpg"
-    },
-    {
-      "id": "2026-11-30-xbox-retraits-fermetures-decembre",
-      "theme": "games",
-      "source": "Pure Xbox",
-      "date": "2026-11-29",
-      "headline": {
-        "pre": "Huit retraits et fermetures de serveurs sur ",
-        "hl": "Xbox",
-        "post": " en décembre"
-      },
-      "summary": "Pure Xbox recense huit retraits du Store ou fermetures de serveurs prévus en décembre 2026. Parmi eux, les serveurs de NBA 2K25 fermeront définitivement le 31 décembre.",
-      "detail": "Il s'agit du dernier récapitulatif de l'année de Pure Xbox, qui regroupe ces annonces plutôt que d'écrire un article par titre. Conan Exiles fusionnera ses serveurs officiels peu peuplés le 3 décembre à partir de 15h UTC, sur Xbox et PlayStation, en préparation de l'édition « Enhanced » sur Xbox Series X|S. SYNDUALITY Echo of Ada perdra sa monétisation le 18 décembre avant une fermeture complète des serveurs en 2027, et NBA 2K25 s'arrêtera le 31 décembre. Cinq jeux seront retirés du Store d'ici fin décembre : Avatar: The Last Airbender - Quest for Balance, Hotel Transylvania 3: Monsters Overboard, Street Outlaws: The List, Street Outlaws 2: Winner Takes All et Trollhunters: Defenders of Arcadia. Les quatre premiers, de l'éditeur GameMill Entertainment, étaient déjà annoncés. HEROish et Where The Snow Settles ont par ailleurs été retirés définitivement récemment, sans téléchargement possible même pour les propriétaires. D'autres retraits imprévus restent possibles, et New World: Aeternum fermera ses serveurs fin janvier 2027.",
-      "tags": [
-        "xbox"
-      ],
-      "points": [
-        "Conan Exiles : fusion de serveurs le 3 décembre",
-        "NBA 2K25 : serveurs fermés le 31 décembre",
-        "SYNDUALITY Echo of Ada : monétisation coupée le 18 décembre",
-        "Cinq jeux retirés du Store Xbox d'ici fin décembre"
-      ],
-      "url": "https://www.purexbox.com/news/2026/11/eight-xbox-delistings-and-server-closures-are-planned-for-december-2026",
-      "image": "https://images.purexbox.com/c6402e1f70538/1280x720.jpg"
-    },
-    {
-      "id": "2026-11-30-game-awards-2026-horaires",
-      "theme": "games",
-      "source": "Pure Xbox",
-      "date": "2026-11-29",
-      "headline": {
-        "pre": "",
-        "hl": "The Game Awards",
-        "post": " 2026 : date et horaires"
-      },
-      "summary": "The Game Awards 2026 auront lieu le jeudi 10 décembre. En France, le début de la cérémonie tombe à 1h30 du matin dans la nuit du 10 au 11 décembre.",
-      "detail": "Pure Xbox publie son guide de la cérémonie : démarrage à 19h30 à New York (EST), soit 1h30 du matin en Europe (CET) le 11 décembre. Le show dure habituellement environ trois heures, voire plus. Il sera diffusé sur la chaîne YouTube des Game Awards et, nouveauté, sur Amazon Prime et Disney+. Aucun jeu n'était confirmé au moment de la rédaction ; Geoff Keighley parle d'un « show très spécial ». Le site évoque des pistes sans confirmation : de nouvelles images de Spyro: A Realm Reborn (avec une possible date de sortie), de Fable et de Clockwork Revolution. Une révélation de la console Xbox Project Helix est jugée peu probable, mais pas impossible. GTA 6 est nommé pour le jeu de l'année et largement attendu comme vainqueur.",
-      "tags": [
-        "evenements"
-      ],
-      "points": [
-        "Cérémonie le 10 décembre, 19h30 EST (1h30 CET le 11)",
-        "Diffusion sur YouTube, Amazon Prime et Disney+",
-        "GTA 6 nommé pour le jeu de l'année",
-        "Aucune annonce confirmée ; Spyro, Fable et Clockwork Revolution évoqués"
-      ],
-      "url": "https://www.purexbox.com/guides/the-game-awards-2026-date-start-times-and-everything-you-need-to-know",
-      "image": "https://images.purexbox.com/8de45eafdd491/1280x720.jpg"
-    },
-    {
-      "id": "2026-11-30-amazon-rachete-decart",
-      "theme": "ai",
-      "source": "TechCrunch",
-      "date": "2026-11-24",
-      "headline": {
-        "pre": "Amazon rachète ",
-        "hl": "Decart",
-        "post": " pour défier Nvidia"
-      },
-      "summary": "Amazon acquiert la startup israélienne Decart, spécialiste de l'optimisation des modèles sur puces, pour environ 7,5 Md$ selon Bloomberg. L'objectif est de tirer davantage de ses puces Trainium.",
-      "detail": "Amazon reprend la technologie et l'équipe de Decart, dont les cofondateurs Dean et Orian Leitersdorf et Moshe Shalev. Le prix de 7,5 Md$ vient de Bloomberg et n'est pas confirmé officiellement par Amazon. Decart développe la Decart Optimization Stack, qui aide les modèles à tourner sur des puces autres que celles de Nvidia, et collabore avec Amazon depuis 2025 sur Trainium. Amazon ne s'intéresse pas aux modèles de monde que Decart développait. Anthropic, déjà client de Trainium, aurait tenté de racheter Decart dans une fourchette de prix proche avant de renoncer, et Nvidia avait investi dans son tour à 4 Md$ de valorisation. Pour Amazon, l'opération vise à rendre Trainium plus facile à adopter et à soutenir l'ambition de faire d'AWS une activité à 1 000 Md$ de revenus.",
-      "tags": [
-        "business"
-      ],
-      "points": [
-        "Prix rapporté : 7,5 Md$, selon Bloomberg",
-        "Decart optimise les modèles pour des puces non Nvidia",
-        "Amazon ne reprend pas les modèles de monde",
-        "Anthropic aurait renoncé à racheter Decart"
-      ],
-      "url": "https://techcrunch.com/2026/11/24/amazons-decart-acquisition-is-a-bet-on-using-software-to-narrow-the-gap-with-nvidia-in-the-ai-chip-race/",
-      "image": "https://techcrunch.com/wp-content/uploads/2022/07/AP22104515656433.jpg?resize=1200,754"
-    },
-    {
-      "id": "2026-11-30-anthropic-action-sous-prix-ipo",
-      "theme": "ai",
-      "source": "TechCrunch",
-      "date": "2026-11-24",
-      "headline": {
-        "pre": "L'action ",
-        "hl": "Anthropic",
-        "post": " passe sous le prix d'introduction"
-      },
-      "summary": "Moins d'une semaine après ses débuts au Nasdaq, l'action Anthropic est tombée à 76 $, sous son prix d'introduction de 83 $. Ce recul est lu comme un test de l'appétit des investisseurs pour l'IA.",
-      "detail": "Anthropic avait fixé son introduction à 83 $ par action et a ouvert à 111,50 $ au Nasdaq. Le mardi 24 novembre, le titre a touché 76 $ en milieu de journée, en baisse de près de 12 % par rapport à la clôture de lundi. Passer sous le prix d'introduction est généralement perçu comme un signal négatif, car les banques fixent d'ordinaire ce prix en dessous de la valeur attendue. Pour TechCrunch, une glissade prolongée pourrait peser sur la valorisation des startups d'IA privées et sur les futures introductions du secteur. Le même jour, Nvidia perdait plus de 7 % après un rebond de plus de 30 % la veille, lié au retour de Jensen Huang comme PDG.",
-      "tags": [
-        "business"
-      ],
-      "points": [
-        "Prix d'introduction : 83 $, plus bas de séance : 76 $",
-        "Ouverture à 111,50 $ moins d'une semaine avant",
-        "Baisse de près de 12 % en une séance",
-        "Nvidia a aussi reculé de plus de 7 %"
-      ],
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305298275.jpg?w=594"
-    },
-    {
-      "id": "2026-11-30-openai-contre-attaque-apple",
-      "theme": "ai",
-      "source": "TechCrunch",
-      "date": "2026-11-28",
-      "headline": {
-        "pre": "",
-        "hl": "OpenAI",
-        "post": " contre-attaque Apple en justice"
-      },
-      "summary": "OpenAI a déposé une plainte reconventionnelle accusant Apple de faire pression sur des fournisseurs pour qu'ils ne travaillent pas avec elle. Apple parle d'une tentative de détourner l'attention de sa propre action.",
-      "detail": "Apple avait poursuivi OpenAI à l'été 2026 pour vol présumé de secrets industriels, affirmant que des dirigeants, dont le directeur du matériel Tang Tan, demandaient à des candidats d'apporter des composants Apple en entretien. Selon Bloomberg, OpenAI a répliqué le 27 novembre : Apple aurait « illégalement » fait pression sur des fournisseurs alors qu'OpenAI se lançait dans le matériel, aurait limité son accès à des ingénieurs par des clauses d'emploi et lui aurait aussi volé des secrets industriels. Apple qualifie la plainte de « tentative transparente de détourner l'attention » et rappelle qu'OpenAI a déjà reçu l'ordre de cesser d'utiliser ses informations confidentielles. OpenAI affirme n'avoir « aucun intérêt » pour les secrets des autres. Les deux groupes s'étaient associés en 2024 pour intégrer ChatGPT à Siri.",
-      "tags": [
-        "business"
-      ],
-      "points": [
-        "Plainte reconventionnelle révélée par Bloomberg le 27 novembre",
-        "Apple accusée de pressions sur les fournisseurs d'OpenAI",
-        "Apple dénonce une manœuvre de diversion",
-        "Partenariat ChatGPT et Siri scellé en 2024"
-      ],
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
     }
   ]
 }
